@@ -23,3 +23,9 @@
 --- 0.3 ---
 [Add] Добавлены параметры CURLOPT_POST, CURLOPT_GET, CURLOPT_PUT, CURLOPT_INFILE
 ```
+
+### Установка модуля
+1. Скачать [архив с модулем](https://github.com/TsSaltan/DevelNext-jURL/archive/master.zip)
+2. Папку **src** из архива перенести в папку с проектом, подтвердить замену файлов и слияние папок
+3. Заново открыть проект в DevelNext
+4. Подключать модуль к форме **НЕ** надо.
