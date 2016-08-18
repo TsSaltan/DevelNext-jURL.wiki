@@ -1,1 +1,1 @@
-Welcome to the DevelNext-jURL wiki!
+Модуль для работы с сетью c поддержкой curl_* функций
