@@ -158,14 +158,14 @@ public function setReturnHeaders($return);
  * Установка файла, куда будет сохранён ответ с сервера (например, при скачивании файла)
  * @param string $file - path/to/file
  */
-public function setFileStream($file);
+public function setInputFile($file);
 
 /**
  * --RU--
  * Установка файла, откуда будут считываться данные в тело запроса (например, при загрузка файла на сервер методом PUT)
  * @param string $file - path/to/file
  */
-public function setBodyFile($file);
+public function setOutputFile($file);
 
 /**
  * --RU--
