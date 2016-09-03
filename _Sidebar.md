@@ -1,5 +1,7 @@
 ## Меню
-**[Описание модуля](https://github.com/TsSaltan/DevelNext-jURL/wiki)**
+**[Описание пакета](https://github.com/TsSaltan/DevelNext-jURL/wiki)**
+
+**[Установка и обновление](https://github.com/TsSaltan/DevelNext-jURL/wiki/Установка)**
 
 **[Методы класса jURL](https://github.com/TsSaltan/DevelNext-jURL/wiki/Методы-класса-jURL)**
 
