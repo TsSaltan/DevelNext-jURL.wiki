@@ -11,4 +11,6 @@
 
 **[Примеры](https://github.com/TsSaltan/DevelNext-jURL/wiki/Примеры)**
 
+**[Демо-проекты](https://github.com/TsSaltan/DevelNext-jURL/wiki/Демо)**
+
 **[Тема на форуме](http://community.develstudio.org/showthread.php/13145-cURL-в-DevelNext)**
